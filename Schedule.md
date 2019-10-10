@@ -12,20 +12,20 @@ Each session will have a combination of presentations and practical exercises. P
   * Testing installation
   * Introduction to command line basics
 
-* **10:00-11:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/1qjokdjbgm8pzie/Introduction_GitHub_1.pptx?dl=0)** 
+* **10:00-11:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/c79uguomdtfcg3k/Introduction_GitHub_1.pptx?dl=0)** 
   * Why use version control, what is Git/GitHub? 
   * Basic Git workflow
 
 * **11:00-11:15: Tea/Coffee**
 
-* **11:15-12:15: [Further ways to manage your own projects](https://www.dropbox.com/s/7yte1opmv40gq9b/Introduction_GitHub_2.pptx?dl=0)**  
+* **11:15-12:15: [Further ways to manage your own projects](https://www.dropbox.com/s/chz05qmakqsc96l/Introduction_GitHub_2.pptx?dl=0)**  
   * When mistakes happen. 
   * Creating branches 
   * Further use of GitHub 
 
 * **12:15-13:15: Lunch**
 
-* **13:15-14:45: [How to collaborate?](https://www.dropbox.com/s/fazjvbmr0qn17vi/Introduction_GitHub_3.pptx?dl=0)** 
+* **13:15-14:45: [How to collaborate?](https://www.dropbox.com/s/nisp9mwxezx32lp/Introduction_GitHub_3.pptx?dl=0)** 
   * Access permissions  
   * How to clone or fork repositories?
   * Benefits of Organisations
