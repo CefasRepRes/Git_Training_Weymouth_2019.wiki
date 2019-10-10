@@ -38,4 +38,4 @@ Each session will have a combination of presentations and practical exercises. P
   * Test all the above with your own projects.
   * Chance to ask any specific questions you might have? 
 
-Please remember to [send us your feedback](https://forms.gle/HmbiausYrRMGbg3m8) at the end of the day!
+Please remember to [send us your feedback](https://forms.gle/GiHo3SzSbrmuYojRA) at the end of the day!
