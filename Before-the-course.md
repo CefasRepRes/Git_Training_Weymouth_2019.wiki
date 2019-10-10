@@ -47,8 +47,7 @@ To change the associated editor for several operting systems please see the [fol
 
 ## IV - WiFi access
 
-If you don't have an eduroam account to access the WiFi at the UEA, then as an alternative it is better to create an account with [Sky WiFi](https://service.thecloud.net/) which is also available on campus. The SSID is "_The Cloud".
-
+If you don't have access to the 'Cefas' WiFi network then an alternative is to connect to 'Cefas_Guest'.
 
 ## V - Bring code/projects you want to track
 
