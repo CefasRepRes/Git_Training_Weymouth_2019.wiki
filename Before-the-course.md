@@ -28,8 +28,16 @@ git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com 
 ```
 
-4. Test that the your editor of choice is correctly setup to work with git by running the following test on the command line (copy+paste).
+4. Test that the your editor of choice is correctly setup correctly. The following command should point towards your chosen editor program e.g. `C:/Program Files/Notepad++/notepad++.exe`
+```
+git config core.editor
+```
 
+The default program is usually [vi](https://en.wikipedia.org/wiki/Vi) - if you haven't used this before, we recommend changing to something more "user friendly". 
+
+To change the associated editor for several operting systems please see the [following instructions](https://help.github.com/en/articles/associating-text-editors-with-git).
+
+Finally, to test everything is working, run the following test on the command line (copy+paste).
 ```
 mkdir deleteme
 cd  deleteme
@@ -39,11 +47,9 @@ git add temp
 git commit
 ```
 
-Note: if you haven't completed step 3 above, the commit step might fail. 
+Note: if you haven't completed step 3 above, the commit step might fail or ask for your user details. 
 
 This should bring up your editor.
-
-To change the associated editor for several operting systems please see the [following instructions](https://help.github.com/en/articles/associating-text-editors-with-git).
 
 ## IV - WiFi access
 
