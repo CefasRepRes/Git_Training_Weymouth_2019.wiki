@@ -22,7 +22,7 @@ In the Windows instalation wizard accept all the default settings **except for t
 `git version x.y.z`
 where x.y.z. is the version you installed.
 
-3. Provide git with your GitHub username and password (copy+paste, replacing with your own details): 
+3. Provide git with your GitHub username and email (copy+paste, replacing with your own details): 
 ```
 git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com 
